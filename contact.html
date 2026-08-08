@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact SpacECE Learning Studio to ask about STEM workshops, student mentoring, and space education programs.">
+  <meta name="keywords" content="contact SpacECE, STEM workshop inquiry, space education contact form">
+  <title>SpacECE Learning Studio | Contact</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">SpacECE</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="site-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1>Tell us what you want to learn next.</h1>
+        <p>Send your workshop or mentoring enquiry. The form includes client-side validation and can be connected to Formspree.</p>
+      </div>
+    </section>
+
+    <section class="section contact-layout">
+      <div class="contact-info">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Start a conversation</h2>
+        <p><strong>Email:</strong> hello@spacece.example</p>
+        <p><strong>Location:</strong> India</p>
+        <p><strong>Hours:</strong> Monday to Saturday, 10:00 AM - 6:00 PM</p>
+      </div>
+
+      <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="program">Interested Program</label>
+          <select id="program" name="program" required>
+            <option value="">Select a program</option>
+            <option value="Space Workshop">Space Workshop</option>
+            <option value="Student Mentoring">Student Mentoring</option>
+            <option value="Project Kit">Project Kit</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error-message"></small>
+        </div>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 SpacECE Learning Studio. Built for the Web Development assessment.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
